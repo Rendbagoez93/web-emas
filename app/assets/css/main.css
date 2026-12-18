@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/plus-jakarta-sans";
+
+/*
+ * Design tokens. Single source of truth for the site's look; DESIGN.md explains usage.
+ * PROVISIONAL palette and fonts: replace with client branding when it arrives (section 9 of docs/web-overview.md).
+ */
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans Variable", "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+
+  --color-gold-50: #fff9e6;
+  --color-gold-100: #fef0bd;
+  --color-gold-200: #fce38a;
+  --color-gold-300: #f7d14f;
+  --color-gold-400: #ebbb1f;
+  --color-gold-500: #d4a017;
+  --color-gold-600: #b07f0c;
+  --color-gold-700: #8a6008;
+  --color-gold-800: #6b4a09;
+  --color-gold-900: #4a3308;
+
+  --color-ink-50: #faf8f5;
+  --color-ink-100: #f2eee7;
+  --color-ink-200: #e3ddd2;
+  --color-ink-300: #cfc7b8;
+  --color-ink-400: #a39b8b;
+  --color-ink-500: #7a7466;
+  --color-ink-600: #5c5749;
+  --color-ink-700: #433f34;
+  --color-ink-800: #2b2820;
+  --color-ink-900: #1a1812;
+  --color-ink-950: #100e0a;
+
+  --color-up: #15803d;
+  --color-down: #b91c1c;
+  --color-wa: #0f7b5f;
+  --color-wa-hover: #0b6b52;
+
+  --radius-card: 1rem;
+  --radius-control: 0.75rem;
+
+  --shadow-card: 0 1px 2px rgb(26 24 18 / 0.06), 0 4px 16px rgb(26 24 18 / 0.06);
+
+  --container-site: 72rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem; /* sticky header height, so #anchors are not hidden */
+    background-color: var(--color-ink-50);
+    color: var(--color-ink-900);
+    font-family: var(--font-sans);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-gold-700);
+    outline-offset: 2px;
+  }
+}
