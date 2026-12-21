@@ -7,9 +7,11 @@ Frontend only. CMS, backend, price source and hosting are TBA, so every data sou
 ## Where the truth lives
 
 - `docs/web-overview.md`: requirements. Site map (§3), global components (§4), homepage sections in order (§5), inner pages (§6), price label rules (§6.3), content checklist (§9), open questions (§11). Read the matching section before building a page or section.
+- `docs/CONTENT.md`: the site's Bahasa Indonesia copy, section by section (numbered to match §3–§6), plus fixed CTA strings, WhatsApp messages, microcopy and SEO meta. Take visible text from here; add new copy here first.
 - `DESIGN.md`: colors, fonts, spacing, component styling. Read before any visual work.
 - `.claude/rules/`: path-scoped conventions, loaded automatically while editing matching files.
 - `.claude/skills/`: procedures. `add-page`, `add-home-section`, `price-and-calculator`, `content-claims-audit`, `ship-check`.
+- `.claude/agents/`: subagents, one per model tier. See Delegation.
 - `app/assets/css/main.css`: design tokens as code (`@theme`).
 - `package.json` scripts and `nuxt.config.ts` are authoritative for commands and modules; this file only records what they cannot tell you.
 
@@ -65,6 +67,16 @@ These protect the client's legal and reputational position; they outrank conveni
 ## Open decisions: ask the user, do not decide silently
 
 Brand colors, fonts and logo (palette in `main.css` is provisional) · theme toggle vs light-only with a dark/light header state · SSR vs static generation (depends on how often prices update) · price source and update frequency · whether `/faq` stays a page or FAQ lives only on Home and in the footer (§3 note) · map view for branches · analytics/GTM · contact form handling · single store vs multiple branches · whether the store also sells gold (§11).
+
+## Delegation
+
+The main session coordinates and talks to the user; subagents do the work, each pinned to a model:
+
+- **Reading** → `scout` (Haiku). Any lookup: where something lives, what a file or doc section says, what uses X. Work from its `path:line` answer.
+- **Planning** → `planner` (Opus). Before a new page, a homepage section, a price/calculator change, or anything touching more than two files.
+- **Writing code** → `implementer` (Sonnet). Hand it the planner's plan, or a precise task. It runs `ship-check` and returns the output.
+
+Flow: `scout` as needed → `planner` → main session asks the user about the plan's **Decisions for the user** (subagents cannot ask) → `implementer` with the answers → main session relays the ship-check output. Small edits to one file, git, and conversation stay in the main session.
 
 ## Definition of done
 

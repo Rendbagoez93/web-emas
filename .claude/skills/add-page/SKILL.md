@@ -5,7 +5,7 @@ description: Add or flesh out a route in app/pages (harga-emas, kalkulator, tent
 
 # Add a page
 
-1. Open `docs/web-overview.md` §3 (site map) and the page's subsection in §6. Note which parts are *embedded Home components* (calculator, FAQ) versus page-only content.
+1. Open `docs/web-overview.md` §3 (site map) and the page's subsection in §6, plus its copy and SEO meta in `docs/CONTENT.md` §4–§5. Note which parts are *embedded Home components* (calculator, FAQ) versus page-only content.
 2. Create or edit `app/pages/<route>.vue` using the route name from §3.
 3. In `<script setup>`: call `useSeoMeta` with Bahasa Indonesia `title`, `description`, `ogTitle`, `ogDescription`; fetch data through a composable.
 4. In the template: a single `<h1>`, `LayoutBreadcrumbs` (inner pages only), then sections. Reuse components from `app/components/home/` for anything shared with Home; build page-only parts in the matching feature folder.
