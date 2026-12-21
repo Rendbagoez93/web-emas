@@ -1,0 +1,29 @@
+{
+  "updatedAt": "2026-12-21T02:00:00Z",
+  "items": [
+    { "code": "24K", "label": "[CONTOH] Emas 24 Karat (kadar 99,9%)", "pricePerGram": 2300000, "changeFromYesterday": 15000 },
+    { "code": "23K", "label": "[CONTOH] Emas 23 Karat (kadar ±95%)", "pricePerGram": 2190000, "changeFromYesterday": 14000 },
+    { "code": "22K", "label": "[CONTOH] Emas 22 Karat (kadar ±91,6%)", "pricePerGram": 2100000, "changeFromYesterday": 13000 },
+    { "code": "916", "label": "[CONTOH] Emas 916", "pricePerGram": 2080000, "changeFromYesterday": 0 },
+    { "code": "18K", "label": "[CONTOH] Emas 18 Karat (kadar 75%)", "pricePerGram": 1720000, "changeFromYesterday": -8000 },
+    { "code": "17K", "label": "[CONTOH] Emas 17 Karat (kadar ±70%)", "pricePerGram": 1620000, "changeFromYesterday": -8000 },
+    { "code": "16K", "label": "[CONTOH] Emas 16 Karat (kadar ±66%)", "pricePerGram": 1520000 },
+    { "code": "10K", "label": "[CONTOH] Emas 10 Karat (kadar ±42%)", "pricePerGram": 960000, "changeFromYesterday": 5000 },
+    { "code": "8K", "label": "[CONTOH] Emas 8 Karat (kadar ±33%)", "pricePerGram": 760000, "changeFromYesterday": 0 },
+    { "code": "6K", "label": "[CONTOH] Emas 6 Karat (kadar 25%)", "pricePerGram": 570000, "changeFromYesterday": -3000 },
+    { "code": "ANTAM", "label": "[CONTOH] Logam Mulia Antam", "pricePerGram": 2290000, "changeFromYesterday": 15000 }
+  ],
+  "weightTable": {
+    "code": "24K",
+    "rows": [
+      { "grams": 0.5, "price": 1150000 },
+      { "grams": 1, "price": 2300000 },
+      { "grams": 2, "price": 4600000 },
+      { "grams": 5, "price": 11500000 },
+      { "grams": 10, "price": 23000000 },
+      { "grams": 25, "price": 57500000 },
+      { "grams": 50, "price": 115000000 },
+      { "grams": 100, "price": 230000000 }
+    ]
+  }
+}

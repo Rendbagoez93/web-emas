@@ -20,7 +20,7 @@ paths:
 - Decorative images get `alt=""`.
 
 **Accessibility**
-- Landmark structure: `<header>`, `<nav aria-label>`, `<main id="konten">`, `<footer>`; the layout provides a "Lewati ke konten" skip link targeting `#konten`.
+- Landmark structure: `<header>`, `<nav aria-label>`, `<main id="konten">`, `<footer>`; the layout provides a "Langsung ke konten utama" skip link (CONTENT §2.1) targeting `#konten`.
 - Accordion: native `<details>` or a `<button aria-expanded aria-controls>`.
 - Form fields have visible `<label>`s; errors use `role="alert"`.
 - Icon-only buttons (hamburger, floating WhatsApp) have an `aria-label`.

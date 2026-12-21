@@ -1,0 +1,23 @@
+[
+  {
+    "name": "[CONTOH] Cabang Bekasi",
+    "city": "Bekasi",
+    "address": "Jl. Contoh Raya No. 1, Bekasi",
+    "phone": "(021) 555-0101",
+    "mapUrl": "https://maps.google.com/?q=Bekasi",
+    "hours": "Senin–Sabtu, 09.00–17.00 WIB"
+  },
+  {
+    "name": "[CONTOH] Cabang Depok",
+    "city": "Depok",
+    "address": "Jl. Contoh Margonda No. 2, Depok",
+    "mapUrl": "https://maps.google.com/?q=Depok",
+    "hours": "Senin–Sabtu, 09.00–17.00 WIB"
+  },
+  {
+    "name": "[CONTOH] Cabang Tangerang",
+    "city": "Tangerang",
+    "address": "Jl. Contoh Merdeka No. 3, Tangerang",
+    "phone": "(021) 555-0103"
+  }
+]

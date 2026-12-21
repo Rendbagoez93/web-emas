@@ -62,7 +62,7 @@ These protect the client's legal and reputational position; they outrank conveni
 3. Trust claims (purity-check method, "tanpa potongan", customer counts, awards, testimonials, document requirements) render only from client-confirmed data. Placeholder text starts with `[CONTOH]` so `content-claims-audit` can find it.
 4. A homepage section with no content is not rendered.
 5. Imitate layout and feel of pusatemas.id and ngedolemas.id; never copy their logos, photos, ambassador images, copy, awards or testimonials.
-6. All WhatsApp links come from the single `buildWhatsAppUrl` util with a prefilled Bahasa Indonesia message.
+6. All WhatsApp links come from `useWhatsApp().link(key, vars)`, the only caller of `buildWhatsAppUrl(phone, message)`, with a prefilled Bahasa Indonesia message.
 
 ## Open decisions: ask the user, do not decide silently
 

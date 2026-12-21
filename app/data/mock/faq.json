@@ -1,0 +1,69 @@
+[
+  {
+    "id": "faq-1",
+    "question": "Bagaimana cara menjual emas di {nama_toko}?",
+    "answer": "[CONTOH] Hubungi admin lewat WhatsApp atau langsung datang ke cabang. Emas Anda ditimbang dan dicek kadarnya, lalu kami sampaikan penawaran harga. Jika Anda setuju, pembayaran langsung diberikan.",
+    "showOnHome": true
+  },
+  {
+    "id": "faq-2",
+    "question": "Jenis emas apa saja yang bisa saya jual?",
+    "answer": "[CONTOH] Kami menerima perhiasan, logam mulia, emas lama, emas patah atau rusak, dan emas tanpa surat. Tanyakan lewat WhatsApp jika Anda ragu.",
+    "showOnHome": true
+  },
+  {
+    "id": "faq-3",
+    "question": "Bagaimana harga emas saya ditentukan?",
+    "answer": "[CONTOH] Harga dihitung dari berat bersih emas dikali Harga Beli Kami per gram sesuai kadarnya pada hari itu. Berat bersih tidak termasuk batu atau bahan lain yang menempel.",
+    "showOnHome": true
+  },
+  {
+    "id": "faq-4",
+    "question": "Apakah harga berubah setiap hari?",
+    "answer": "[CONTOH] Ya. Harga Beli Kami mengikuti pergerakan harga emas dan diperbarui setiap pagi. Waktu pembaruan terakhir selalu tertera di atas daftar harga.",
+    "showOnHome": true
+  },
+  {
+    "id": "faq-5",
+    "question": "Apakah emas saya dicek terlebih dahulu?",
+    "answer": "[CONTOH] Ya. Setiap emas ditimbang dan diperiksa kadarnya dengan alat XRF di depan Anda sebelum kami memberi penawaran.",
+    "showOnHome": true
+  },
+  {
+    "id": "faq-6",
+    "question": "Apakah saya perlu membawa KTP atau dokumen lain?",
+    "answer": "[CONTOH] Persyaratan dokumen belum dikonfirmasi. Jawaban ini harus ditulis atau disetujui langsung oleh pemilik toko sebelum tayang.",
+    "showOnHome": false,
+    "legalSensitive": true
+  },
+  {
+    "id": "faq-7",
+    "question": "Bagaimana cara pembayarannya?",
+    "answer": "[CONTOH] Pembayaran diberikan tunai atau transfer ke rekening atas nama Anda setelah Anda menyetujui penawaran.",
+    "showOnHome": true
+  },
+  {
+    "id": "faq-8",
+    "question": "Berapa lama prosesnya?",
+    "answer": "[CONTOH] Umumnya sekitar 15 menit, tergantung jumlah emas dan antrean di cabang.",
+    "showOnHome": false
+  },
+  {
+    "id": "faq-9",
+    "question": "Apakah ada minimal berat emas yang bisa dijual?",
+    "answer": "[CONTOH] Aturan berat minimum belum dikonfirmasi. Tanyakan kepada admin lewat WhatsApp.",
+    "showOnHome": false
+  },
+  {
+    "id": "faq-10",
+    "question": "Apakah hasil kalkulator sama dengan harga final?",
+    "answer": "Belum tentu. Kalkulator memakai Harga Beli Kami hari ini dan berat yang Anda masukkan. Harga final mengikuti berat dan kadar hasil pengecekan di cabang.",
+    "showOnHome": false
+  },
+  {
+    "id": "faq-11",
+    "question": "Apakah saya wajib menjual setelah emas dicek?",
+    "answer": "[CONTOH] Tidak. Jika penawaran belum sesuai, Anda boleh membawa pulang emas Anda.",
+    "showOnHome": false
+  }
+]

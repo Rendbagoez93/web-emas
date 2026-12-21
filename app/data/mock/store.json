@@ -1,0 +1,14 @@
+{
+  "legalName": "[CONTOH] PT Toko Emas Contoh",
+  "tagline": "[CONTOH] Jual emas dengan harga terbuka, dicek di depan mata Anda.",
+  "phone": "(021) 555-0100",
+  "email": "halo@example.com",
+  "address": "Jl. Contoh Kantor Pusat No. 10, Jakarta",
+  "hours": "[CONTOH] Senin–Sabtu, 09.00–17.00 WIB",
+  "socials": {
+    "instagram": "https://www.instagram.com/",
+    "tiktok": "https://www.tiktok.com/",
+    "youtube": "https://www.youtube.com/"
+  },
+  "foundedYear": 2010
+}

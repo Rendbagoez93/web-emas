@@ -126,6 +126,9 @@ Root label: "Beranda". Separator is visual only. Current page is not a link.
 | Change chip, flat (aria) | Sama dengan kemarin |
 | Link copied toast | Tautan berhasil disalin |
 | External link (aria suffix) | (membuka tab baru) |
+| Hero carousel, region label | Sorotan utama |
+| Hero carousel, slide label | Slide {n} dari {total} |
+| Hero carousel, controls | Slide sebelumnya · Slide berikutnya · Jeda geser otomatis · Putar geser otomatis |
 
 ---
 
@@ -303,7 +306,7 @@ Mock items for layout only. They never ship:
 - **Subjudul**: Belum menemukan jawabannya? Tanyakan langsung kepada admin kami.
 - **Link under the list**: Chat WhatsApp → `wa.faq`
 
-Home shows items 1–7. `/faq` shows all.
+Home shows items 1–5 and 7 (`showOnHome`). Item 6 (documents) stays off Home until the client writes the answer. `/faq` shows all.
 
 1. **Bagaimana cara menjual emas di {nama_toko}?**
    Hubungi admin lewat WhatsApp atau langsung datang ke cabang. Emas Anda ditimbang dan dicek kadarnya, lalu kami sampaikan penawaran harga. Jika Anda setuju, pembayaran langsung diberikan. `[CONTOH]`

@@ -1,0 +1,69 @@
+{
+  "heroSlides": [
+    {
+      "id": "hero-1",
+      "headline": "Jual Emas dengan Harga yang Terbuka",
+      "body": "Perhiasan, logam mulia, hingga emas lama atau rusak. Kami cek kadarnya, kami hitung bersama Anda, dan keputusan tetap di tangan Anda.",
+      "primaryCta": { "label": "Konsultasi Gratis", "whatsappKey": "general" },
+      "secondaryCta": { "label": "Hitung Harga Emas", "to": "#kalkulator" },
+      "showTimestamp": true
+    },
+    {
+      "id": "hero-2",
+      "headline": "Cek Harga Beli Kami Sebelum Anda Datang",
+      "body": "Harga per gram untuk setiap kadar tampil di sini, lengkap dengan waktu pembaruannya. Tidak perlu menebak.",
+      "primaryCta": { "label": "Lihat Harga Hari Ini", "to": "#harga" }
+    }
+  ],
+  "trustHighlights": [
+    {
+      "id": "trust-purity",
+      "icon": "lucide:scan-search",
+      "title": "[CONTOH] Cek Kadar dengan Alat XRF",
+      "body": "[CONTOH] Kadar emas diukur dengan alat XRF, sehingga hasilnya terukur dan bisa Anda lihat langsung."
+    },
+    {
+      "id": "trust-in-front",
+      "icon": "lucide:eye",
+      "title": "Dicek di Depan Anda",
+      "body": "[CONTOH] Penimbangan dan pengecekan dilakukan di hadapan Anda. Emas Anda tidak pernah dibawa ke ruang lain."
+    },
+    {
+      "id": "trust-transparent",
+      "icon": "lucide:scale",
+      "title": "Harga Dihitung Terbuka",
+      "body": "[CONTOH] Berat, kadar, dan harga per gram kami tunjukkan sebelum Anda setuju. Anda tahu persis dari mana angkanya."
+    },
+    {
+      "id": "trust-friendly",
+      "icon": "lucide:hand-heart",
+      "title": "Dilayani dengan Ramah",
+      "body": "Silakan bertanya sebanyak yang Anda perlukan. Staf kami menjelaskan setiap langkah dengan sabar."
+    }
+  ],
+  "steps": [
+    {
+      "id": "step-contact",
+      "title": "Hubungi atau Datang",
+      "body": "Tanyakan harga lewat WhatsApp, atau langsung bawa emas Anda ke cabang terdekat."
+    },
+    {
+      "id": "step-check",
+      "title": "Emas Dicek di Depan Anda",
+      "body": "[CONTOH] Kami menimbang emas Anda dan memeriksa kadarnya dengan alat XRF."
+    },
+    {
+      "id": "step-offer",
+      "title": "Terima Penawaran",
+      "body": "[CONTOH] Kami tunjukkan berat, kadar, dan harga per gram yang dipakai. Jika belum cocok, Anda boleh tidak menjual."
+    },
+    {
+      "id": "step-payment",
+      "title": "Terima Pembayaran",
+      "body": "[CONTOH] Setelah Anda setuju, pembayaran diberikan tunai atau transfer saat itu juga."
+    }
+  ],
+  "about": {
+    "body": "[CONTOH] Sejak {tahun_berdiri}, {nama_toko} membantu masyarakat menjual emas dengan proses yang jelas dan harga yang bisa dipertanggungjawabkan. Kami percaya pelanggan berhak tahu bagaimana nilai emasnya dihitung."
+  }
+}

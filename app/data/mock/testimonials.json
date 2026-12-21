@@ -1,0 +1,23 @@
+[
+  {
+    "id": "testi-1",
+    "name": "Ibu R.",
+    "city": "Bekasi",
+    "rating": 5,
+    "text": "[CONTOH] Prosesnya cepat dan saya bisa lihat sendiri waktu emas saya dicek. Harganya dijelaskan dengan rinci."
+  },
+  {
+    "id": "testi-2",
+    "name": "Bapak A.",
+    "city": "Depok",
+    "rating": 5,
+    "text": "[CONTOH] Saya jual cincin lama yang sudah patah. Kirain tidak laku, ternyata tetap dihargai sesuai beratnya."
+  },
+  {
+    "id": "testi-3",
+    "name": "Mbak S.",
+    "city": "Tangerang",
+    "rating": 4,
+    "text": "[CONTOH] Admin WhatsApp-nya responsif. Saya tanya harga dulu, besoknya baru datang ke cabang."
+  }
+]
