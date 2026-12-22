@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | Draft v0.1 (14 December 2026) |
+| **Status** | v0.1 (14 December 2026) |
 | **Stack (frontend)** | NuxtJS + Vue |
 | **Site language** | Bahasa Indonesia (primary) |
 | **Scope of this document** | Frontend only: pages, sections, components, content. CMS and backend are **TBA**. |
@@ -57,7 +57,7 @@ The goal is to **imitate the layout, patterns, and feel**, not copy assets (logo
 /faq                   FAQ (also embedded on Home)
 ```
 
-Header nav: **Beranda · Harga Emas · Kalkulator · Cabang · Tentang · Berita · Kontak** ("Cabang" jumps to the branches section on Home, since there is no separate branch page) and a CTA button **"Konsultasi Gratis"** (WhatsApp).
+Header nav: **Beranda · Harga Emas · Cabang · Tentang · Berita · Kontak** ("Cabang" jumps to the branches section on Home, since there is no separate branch page) and a CTA button **"Konsultasi Gratis"** (WhatsApp).
 
 > FAQ can stay in the footer / Home only. Decide later whether it needs its own page.
 
@@ -87,7 +87,7 @@ Anchor IDs are in brackets.
 
 ### 5.1 Hero [`#beranda`]
 - Carousel or static hero (2–3 slides max), with H1 headline, one supporting line, and CTA "Konsultasi Gratis".
-- Secondary CTA: "Hitung Harga Emas" (scrolls to calculator).
+- No secondary CTA: the calculator is no longer on Home (see 5.5).
 - Small "Harga diperbarui: <date, time WIB>" line.
 - Visual: client's own photo or illustration, not ambassador images from the references.
 
@@ -107,34 +107,31 @@ Three or four cards:
 ### 5.4 Price by Weight (optional)
 - Table or cards by weight (e.g. 0.5 g to 100 g) *only if the client publishes it*. Needs clear labels (see 6.3).
 
-### 5.5 Gold Calculator [`#kalkulator`]
-- Select karat → enter weight (grams) → show **estimated value** and the per-gram rate used.
-- Mandatory disclaimer: *"Hasil ini hanya estimasi. Harga final mengikuti hasil pengecekan kadar dan kondisi emas."*
-- CTA under the result: "Lanjut ke WhatsApp" (prefilled with karat, weight, and estimate).
 
-### 5.6 How It Works
+### 5.5 How It Works
 Three to four steps, e.g. Bring your gold → Check purity in front of you → Get the offer → Cash/transfer. Final steps depend on the client's real process.
 
-### 5.7 Branches [`#cabang`]
+### 5.6 Branches [`#cabang`]
 - City chips (filter) + search box.
 - Branch cards (grid on desktop, list on mobile).
 - All branch information lives in this section; there are no separate branch pages.
 - Optionally a map view later.
 
-### 5.8 Awards / Recognition (conditional)
+### 5.7 Awards / Recognition (conditional)
+
 Only include if the client has real awards; each links to a news article.
 
-### 5.9 Testimonials
+### 5.8 Testimonials
 - Real customer reviews with names and stars.
 - Optional line such as "Dipercaya oleh X+ nasabah" **only with a real number**.
 
-### 5.10 About Teaser [`#tentang`]
+### 5.9 About Teaser [`#tentang`]
 Short story, vision, and mission; link to `/tentang`.
 
-### 5.11 News Preview
+### 5.10 News Preview
 Latest 3 articles from `/berita`.
 
-### 5.12 FAQ [`#faq`]
+### 5.11 FAQ [`#faq`]
 Suggested questions:
 - How do I sell gold here?
 - What types of gold can I sell? (jewelry, bars, broken, old, inherited, without certificate, if applicable)
@@ -144,10 +141,10 @@ Suggested questions:
 - Do I need ID or documents? *(client to confirm; legal accuracy matters)*
 - How do I get paid?
 
-### 5.13 Closing CTA Banner
+### 5.12 Closing CTA Banner
 Headline + "Konsultasi Gratis" WhatsApp button.
 
-### 5.14 Footer
+### 5.13 Footer
 See section 4.
 
 ---
@@ -162,22 +159,20 @@ See section 4.
 - Placeholder block for a **price history chart** (data and library TBA).
 - Disclaimer about estimates and inspection.
 
-### 6.2 `/kalkulator` — Calculator
-Same component as Home, with more explanatory text and the FAQ below it.
 
-### 6.3 Price label rules (important)
+### 6.2 Price label rules (important)
 Every price block must state the direction in plain language, for example:
 - **"Harga Beli Kami"**: what the store pays the customer.
 - Never use "Harga Beli" or "Harga Jual" without saying whose perspective it is.
 - If the store also sells gold, use a separate section and name it clearly.
 
-### 6.4 `/tentang`
+### 6.3 `/tentang`
 Company story, vision and mission, process, team/office photos, awards (if any), licenses/legal info (if the client provides).
 
-### 6.5 `/berita`
+### 6.4 `/berita`
 Article cards with image, title, date, excerpt; pagination. Detail page with share buttons and related articles.
 
-### 6.6 `/kontak`
+### 6.5 `/kontak`
 WhatsApp button, phone, email, head office address, link to the branches section on Home, opening hours. Optional contact form (**form handling TBA**).
 
 ---

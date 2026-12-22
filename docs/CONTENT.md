@@ -89,7 +89,7 @@ All go through `buildWhatsAppUrl(message)`. Line breaks are `\n`.
 
 ### 2.1 Header
 
-- Nav (from `app/data/nav.ts`): **Beranda · Harga Emas · Kalkulator · Cabang · Tentang · Berita · Kontak**
+- Nav (from `app/data/nav.ts`): **Beranda · Harga Emas · Cabang · Tentang · Berita · Kontak**
 - CTA button: **Konsultasi Gratis** → `wa.general`
 - Mobile menu, aria labels: "Buka menu" / "Tutup menu"
 - Skip link: "Langsung ke konten utama"
@@ -144,7 +144,7 @@ Up to three slides. Only slide 1 carries the page's `<h1>`; slides 2–3 use `<p
 - **H1**: Jual Emas dengan Harga yang Terbuka
 - **Supporting line**: Perhiasan, logam mulia, hingga emas lama atau rusak. Kami cek kadarnya, kami hitung bersama Anda, dan keputusan tetap di tangan Anda.
 - **CTA primary**: Konsultasi Gratis → `wa.general`
-- **CTA secondary**: Hitung Harga Emas → `#kalkulator`
+- **CTA secondary**: none (the calculator is no longer on Home)
 - **Timestamp**: `price.updated`
 
 **Slide 2**
@@ -199,6 +199,8 @@ Card 3 variant, **only if the client confirms it in writing**: title "Tanpa Poto
 - **Note**: Harga untuk berat lain dihitung dengan cara yang sama: berat × harga per gram.
 
 ### 3.5 Gold calculator `#kalkulator` (§5.5)
+
+> Note: the calculator is no longer on Home. This copy is kept for `/kalkulator` (§4.2).
 
 - **Eyebrow**: Kalkulator Emas
 - **H2**: Berapa Nilai Emas Anda?
@@ -263,6 +265,8 @@ Step count and order follow the client's real process.
 - **Subjudul**: Kami siap membantu Anda di alamat berikut.
 
 ### 3.8 Awards (§5.8) *(kondisional: real awards only)*
+
+> Note: the awards section is no longer on Home. This copy is kept for `/tentang` (§4.3).
 
 - **Eyebrow**: Penghargaan
 - **H2**: Pengakuan atas Pelayanan Kami

@@ -49,10 +49,8 @@ useSchemaOrg([
     <HomeTrust />
     <HomePrices />
     <HomePriceByWeight />
-    <LazyHomeCalculator hydrate-on-visible />
     <HomeSteps />
     <LazyHomeBranches hydrate-on-visible />
-    <HomeAwards />
     <HomeTestimonials />
     <HomeAbout />
     <HomeNews />

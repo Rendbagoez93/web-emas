@@ -1,6 +1,6 @@
 import { copy, type CalcErrorReason } from '~/data/copy'
 
-/** State and derived result for the gold calculator. Shared by the home section and /kalkulator. */
+/** State and derived result for the gold calculator on /kalkulator. */
 export function useCalculator() {
   const { data: snapshot, status } = usePrices()
   const { link } = useWhatsApp()

@@ -24,11 +24,6 @@ export const homeCopy = {
     headerPrice: 'Harga Beli Kami',
     note: 'Harga untuk berat lain dihitung dengan cara yang sama: berat × harga per gram.',
   },
-  calculator: {
-    eyebrow: 'Kalkulator Emas',
-    title: 'Berapa Nilai Emas Anda?',
-    subtitle: 'Pilih jenis emas dan masukkan beratnya. Estimasi muncul langsung, berdasarkan Harga Beli Kami hari ini.',
-  },
   steps: {
     eyebrow: 'Cara Jual Emas',
     title: 'Empat Langkah Menjual Emas',
@@ -51,12 +46,6 @@ export const homeCopy = {
     noResults: 'Belum ada cabang yang cocok dengan "{kata_kunci}". Coba kata lain atau pilih kota.',
     phoneLine: 'Telepon: {telepon}',
     hoursLine: 'Jam buka: {jam}',
-  },
-  awards: {
-    eyebrow: 'Penghargaan',
-    title: 'Pengakuan atas Pelayanan Kami',
-    subtitle: 'Penghargaan yang pernah diterima {nama_toko}.',
-    readNews: 'Baca beritanya',
   },
   testimonials: {
     eyebrow: 'Testimoni',
